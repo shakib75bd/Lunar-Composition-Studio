@@ -799,6 +799,20 @@ export default function Home() {
           </div>
         </div>
       </main>
+
+      {/* Footer */}
+      <footer className="bg-gray-900/80 backdrop-blur-lg border-t border-gray-700/50 py-4">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center">
+            <p
+              className="text-sm text-gray-400"
+              style={{ fontFamily: "var(--font-space)" }}
+            >
+              © {new Date().getFullYear()} Shakib Hossen Shanto
+            </p>
+          </div>
+        </div>
+      </footer>
     </div>
   );
 }

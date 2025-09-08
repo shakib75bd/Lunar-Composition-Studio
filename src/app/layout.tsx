@@ -22,6 +22,11 @@ export const metadata: Metadata = {
   title: "Lunar Composition Studio",
   description:
     "Transform your lunar photography into stunning artistic compositions",
+  icons: {
+    icon: "/moon-icon.svg",
+    shortcut: "/moon-icon.svg",
+    apple: "/moon-icon.svg",
+  },
 };
 
 export default function RootLayout({
