@@ -514,12 +514,12 @@ export default function Home() {
                         />
                         <label
                           htmlFor="file-upload"
-                          className="flex items-center justify-center w-full h-16 border-2 border-dashed border-gray-600 rounded-xl cursor-pointer transition-all duration-300 hover:border-cyan-400 hover:bg-cyan-400/5 group-hover:shadow-lg group-hover:shadow-cyan-400/20 relative overflow-hidden"
+                          className="flex items-center justify-center w-full h-20 border-2 border-dashed border-cyan-500/50 rounded-xl cursor-pointer transition-all duration-300 hover:border-cyan-400 hover:bg-cyan-400/10 group-hover:shadow-xl group-hover:shadow-cyan-400/30 relative overflow-hidden bg-gradient-to-br from-cyan-500/5 to-blue-500/5 backdrop-blur-sm"
                         >
-                          <div className="absolute inset-0 bg-gradient-to-r from-cyan-500/10 to-blue-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                          <div className="absolute inset-0 bg-gradient-to-r from-cyan-500/15 to-blue-500/15 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                           <div className="text-center relative z-10">
                             <svg
-                              className="mx-auto h-8 w-8 text-gray-400 group-hover:text-cyan-400 transition-colors"
+                              className="mx-auto h-10 w-10 text-cyan-400 group-hover:text-cyan-300 transition-colors drop-shadow-lg"
                               fill="none"
                               viewBox="0 0 24 24"
                               stroke="currentColor"
@@ -532,13 +532,28 @@ export default function Home() {
                               />
                             </svg>
                             <p
-                              className="mt-2 text-sm text-gray-400 group-hover:text-cyan-400 transition-colors"
+                              className="mt-2 text-sm sm:text-base font-medium text-cyan-200 group-hover:text-cyan-100 transition-colors drop-shadow-sm"
                               style={{ fontFamily: "var(--font-space)" }}
                             >
                               Drop files here or click to browse
                             </p>
                           </div>
                         </label>
+                      </div>
+
+                      {/* Image Cropping Instruction */}
+                      <div className="bg-blue-900/20 border border-blue-700/30 rounded-lg p-3 mt-3">
+                        <div className="flex items-start space-x-2">
+                          <span className="text-blue-400 mt-0.5">💡</span>
+                          <p
+                            className="text-sm text-blue-200 leading-relaxed"
+                            style={{ fontFamily: "var(--font-space)" }}
+                          >
+                            <strong>Pro Tip:</strong> Please crop all your
+                            images so that 80% of the image is the moon and
+                            center for the best compositions.
+                          </p>
+                        </div>
                       </div>
                     </div>
 
